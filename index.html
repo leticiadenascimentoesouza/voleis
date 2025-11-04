@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placar de Vôlei Interativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="score-container">
+        <h1>Placar de Vôlei 🏐</h1>
+        
+        <table class="sets-table">
+            <thead>
+                <tr>
+                    <th>Equipe</th>
+                    <th>Sets</th>
+                    <th>1º Set</th>
+                    <th>2º Set</th>
+                    <th>3º Set</th>
+                    <th>4º Set</th>
+                    <th>5º Set</th>
+                </tr>
+            </thead>
+            <tbody id="sets-body">
+                <tr>
+                    <td>Time A</td>
+                    <td id="setsA">0</td>
+                    <td class="set-score" data-set="0">0</td>
+                    <td class="set-score" data-set="1">0</td>
+                    <td class="set-score" data-set="2">0</td>
+                    <td class="set-score" data-set="3">0</td>
+                    <td class="set-score" data-set="4">0</td>
+                </tr>
+                <tr>
+                    <td>Time B</td>
+                    <td id="setsB">0</td>
+                    <td class="set-score" data-set="5">0</td>
+                    <td class="set-score" data-set="6">0</td>
+                    <td class="set-score" data-set="7">0</td>
+                    <td class="set-score" data-set="8">0</td>
+                    <td class="set-score" data-set="9">0</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <hr>
+
+        <div class="current-score">
+            <div class="team-score">
+                <h2>Time A</h2>
+                <div id="scoreA" class="points">0</div>
+                <button onclick="addPoint('A')">Adicionar Ponto (+1)</button>
+            </div>
+            
+            <div class="separator">VS</div>
+            
+            <div class="team-score">
+                <h2>Time B</h2>
+                <div id="scoreB" class="points">0</div>
+                <button onclick="addPoint('B')">Adicionar Ponto (+1)</button>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button onclick="endSet()">Encerrar Set</button>
+            <button onclick="resetAll()">Reiniciar Jogo</button>
+            <p id="message" class="message"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
